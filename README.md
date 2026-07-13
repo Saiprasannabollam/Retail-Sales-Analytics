@@ -40,6 +40,11 @@ Retail-Sales-Analytics/
 └── README.md
 ```
 
+## Dashboard Preview
+
+![Retail Sales Analytics Dashboard](images/Dashboard.png)
+
+
 ---
 
 ## 📊 Dashboard KPIs
