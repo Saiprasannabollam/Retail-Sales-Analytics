@@ -42,7 +42,7 @@ Retail-Sales-Analytics/
 
 ## Dashboard Preview
 
-![Retail Sales Analytics Dashboard](images/Dashboard.png)
+![Retail Sales Analytics Dashboard](PowerBI/Dashboard.png)
 
 
 ---
